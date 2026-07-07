@@ -107,3 +107,11 @@ Foram desenvolvidas consultas para:
 
 Criar ambiente virtual:
 
+python -m venv venv
+
+pip install -r requirements.txt
+
+python Pipeline/01_orders_pipeline.py
+
+
+
